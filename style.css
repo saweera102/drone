@@ -1,0 +1,30 @@
+body{
+    background:#f4f7fb;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+.stat-card{
+    border-radius:20px;
+    padding:20px;
+    color:white;
+}
+
+.stat-blue{
+    background:linear-gradient(45deg,#0d6efd,#4ea5ff);
+}
+
+.stat-green{
+    background:linear-gradient(45deg,#198754,#4bd18f);
+}
+
+.stat-red{
+    background:linear-gradient(45deg,#dc3545,#ff7b8a);
+}
+
+.stat-orange{
+    background:linear-gradient(45deg,#fd7e14,#ffb347);
+}
